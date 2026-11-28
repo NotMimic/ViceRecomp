@@ -102,7 +102,7 @@ impl eframe::App for OverlayApp {
             alpha,
         );
         let width = 280.0 * self.scale;
-        egui::Area::new("victory_hud".into())
+        egui::Area::new("vicerecomp_hud".into())
             .anchor(egui::Align2::RIGHT_TOP, egui::vec2(-24.0, 24.0))
             .interactable(true)
             .show(ctx, |ui| {
@@ -116,7 +116,7 @@ impl eframe::App for OverlayApp {
                         ui.horizontal(|ui| {
                             ui.label(egui::RichText::new("V").size(23.0).strong().color(PINK));
                             ui.vertical(|ui| {
-                                ui.label(egui::RichText::new("VICTORY").size(16.0).strong().color(egui::Color32::WHITE));
+                                ui.label(egui::RichText::new("ViceRecomp").size(16.0).strong().color(egui::Color32::WHITE));
                                 ui.label(egui::RichText::new("PERFORMANCE HUD").size(8.5).strong().color(CYAN));
                             });
                             ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
@@ -209,11 +209,11 @@ fn main() -> eframe::Result<()> {
         viewport: egui::ViewportBuilder::default()
             .with_inner_size([1000.0, 700.0])
             .with_min_inner_size([600.0, 420.0])
-            .with_title("The VICTORY Overlay — Rust Preview"),
+            .with_title("ViceRecomp Overlay — Rust Preview"),
         ..Default::default()
     };
     eframe::run_native(
-        "The VICTORY Overlay",
+        "ViceRecomp Overlay",
         options,
         Box::new(|_cc| Ok(Box::<OverlayApp>::default())),
     )
