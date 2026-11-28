@@ -1,0 +1,9 @@
+[package]
+name = "the-victory-overlay"
+version = "0.1.0"
+edition = "2021"
+description = "Standalone Rust preview of a VICTORY performance HUD"
+
+[dependencies]
+eframe = { version = "0.31", default-features = true }
+egui = "0.31"
